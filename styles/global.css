@@ -1,0 +1,40 @@
+/* General layout */
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  margin-top: 1.5rem;
+}
+
+.list {
+  margin-top: 1rem;
+  margin-left: 1rem;
+}
+
+.list li {
+  margin-bottom: 0.5rem;
+}
+
+/* Sponsor cards */
+.sponsor-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-top: 1.5rem;
+}
+
+.sponsor-card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
